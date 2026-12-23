@@ -92,6 +92,11 @@ body {
   font-weight: 800;
 }
 
+/* docsify colours heading text through .anchor span (#34495e), dark on the dark theme. */
+.markdown-section .anchor span {
+  color: var(--ink);
+}
+
 .markdown-section h2 {
   border-bottom: 1px solid var(--line);
   padding-bottom: 0.3em;
@@ -290,13 +295,16 @@ section.cover {
   color: var(--chrome);
 }
 
-section.cover .mask {
+/* .has-mask matches docsify's own rule (section.cover.has-mask .mask: white, 0.8), which otherwise wins. */
+section.cover.has-mask .mask {
   background-color: #0f0d0d;
-  opacity: 0.55;
+  opacity: 0.68;
 }
 
 section.cover .cover-main {
   max-width: 640px;
+  margin: 0 auto;
+  padding: 0 16px;
 }
 
 section.cover h1 {
@@ -330,7 +338,7 @@ section.cover ul {
   opacity: 0.92;
 }
 
-section.cover p:last-child a {
+section.cover .cover-main > p:last-child a {
   border-color: var(--chrome);
   color: var(--chrome);
   border-radius: 999px;
@@ -338,13 +346,13 @@ section.cover p:last-child a {
   font-weight: 600;
 }
 
-section.cover p:last-child a:last-child {
+section.cover .cover-main > p:last-child a:last-child {
   background-color: var(--accent);
   border-color: var(--accent);
   color: #fff;
 }
 
-section.cover p:last-child a:hover {
+section.cover .cover-main > p:last-child a:hover {
   opacity: 0.85;
 }
 
