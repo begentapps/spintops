@@ -8,7 +8,7 @@ On the title screen, choose **Play the computer** or **Two players**. For the Ch
 
 ## 2. Build your top
 
-Every top has three parts. Use **<** and **>** to change each one. The bars show how good your top is at **attack**, **defence** and **stamina** (how long it spins).
+Every top has three parts. Use <strong>&lt;</strong> and <strong>&gt;</strong> to change each one. The bars show how good your top is at **attack**, **defence** and **stamina** (how long it spins).
 
 | Part | What it does | Examples |
 |---|---|---|
@@ -20,7 +20,7 @@ Parts you haven't got yet show their price. Press **Ready!** when your top is bu
 
 ## 3. Pick the arena
 
-Use **<** and **>** to pick an arena, and the switch to choose **Smash-up** (parts break off when tops crash hard) or **Classic** (tops stay in one piece). Then press **Go!**.
+Use <strong>&lt;</strong> and <strong>&gt;</strong> to pick an arena, and the switch to choose **Smash-up** (parts break off when tops crash hard) or **Classic** (tops stay in one piece). Then press **Go!**.
 
 ## 4. Launch
 
